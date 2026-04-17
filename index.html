@@ -1,51 +1,30 @@
 <!DOCTYPE html>
 <html>
 <head>
-  <title>Funny Chaos 😈😂</title>
+  <title>My Chaos Buttons</title>
 </head>
+<body>
 
-<body style="background-color: black; color: white; text-align: center; font-family: Arial;">
+<h1>🎮 My Button Game</h1>
 
-  <h1>😂 CHAOS + FUNNY BUTTONS 😈</h1>
+<button onclick="alert('You pressed Button 1! 🎉')">Button 1</button>
 
-  <button onclick="insult()">😏 Roast Me</button>
-  <button onclick="fakeLoading()">⏳ Don't Click</button>
-  <button onclick="explode()">💥 Explode</button>
-  <button onclick="runAway(this)">🏃 Catch Me</button>
+<button onclick="alert('BOOM 💥 Button 2!')">Button 2</button>
 
-  <p id="text"></p>
+<button onclick="document.body.style.backgroundColor='lightblue'">
+Change Color 💜
+</button>
 
-  <script>
+<button onclick="document.body.innerHTML += '<h2>CHAOS MODE 😆</h2>'">
+Chaos Button
+</button>
 
-    function insult() {
-      let roasts = [
-        "You click too fast 😂",
-        "That button is scared of you 😳",
-        "Why are you clicking EVERYTHING 😏",
-        "You again?? 🤣"
-      ];
-      document.getElementById("text").innerHTML =
-        roasts[Math.floor(Math.random() * roasts.length)];
-    }
+<br><br>
 
-    function fakeLoading() {
-      document.getElementById("text").innerHTML = "Loading...";
-      setTimeout(() => {
-        document.getElementById("text").innerHTML = "Haha nothing happened 😈";
-      }, 2000);
-    }
-
-    function explode() {
-      document.body.innerHTML = "<h1>💥 BOOM 💥</h1><p>You broke it 😂</p>";
-    }
-
-    function runAway(btn) {
-      btn.style.position = "absolute";
-      btn.style.left = Math.random()*90 + "%";
-      btn.style.top = Math.random()*90 + "%";
-    }
-
-  </script>
+<!-- RESET BUTTON -->
+<button onclick="location.reload()">
+Reset 🔄
+</button>
 
 </body>
 </html>
